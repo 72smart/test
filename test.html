@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GasWise</title>
+  <meta name="telegram-app-title" content="GasWise">
+  <meta name="telegram-app-description" content="Save gas fees. Earn $100.">
+  <style>
+    body { background: #000; color: #fff; padding: 30px; font-family: sans-serif; text-align: center; }
+    .btn { display: inline-block; background: #ef4444; color: white; padding: 15px 30px; margin: 20px; text-decoration: none; border-radius: 12px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>✅ GasWise is LIVE</h1>
+  <p>Mini App working inside Telegram!</p>
+  <a href="https://www.binance.com/en/register?ref=YOUR_ID" class="btn" target="_blank">Claim $100 Bonus</a>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script>
+    if (window.Telegram?.WebApp) {
+      Telegram.WebApp.ready();
+      Telegram.WebApp.expand();
+    }
+  </script>
+</body>
+</html>
